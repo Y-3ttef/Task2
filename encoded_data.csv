@@ -1,0 +1,11 @@
+Country_France,Country_Germany,Country_Spain,Age,Salary,Purchased
+True,False,False,44,72000.0,No
+False,False,True,27,48000.0,Yes
+False,True,False,30,54000.0,No
+False,False,True,38,61000.0,No
+False,True,False,40,,Yes
+True,False,False,35,58000.0,Yes
+False,False,True,30,52000.0,No
+True,False,False,48,48000.0,Yes
+False,True,False,50,83000.0,No
+True,False,False,37,67000.0,Yes
